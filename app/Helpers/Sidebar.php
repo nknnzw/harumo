@@ -76,6 +76,15 @@ class Sidebar
           'ajax_load' => false,
           'childrens' => []
         ],
+        [
+          'name' => 'Transaction',
+          'icon' => 'ti ti-receipt',
+          'key' => 'transaction',
+          'base_key' => 'transaction',
+          'visibility' => in_array($role, ['admin']),
+          'ajax_load' => false,
+          'childrens' => []
+        ],
       ];
   }
 

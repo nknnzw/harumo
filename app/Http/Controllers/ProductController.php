@@ -12,11 +12,14 @@ class ProductController extends DefaultController
     protected $generalUri;
     protected $tableHeaders;
     protected $importExcelConfig;
+    // protected $actionButtons;
+    // protected $arrPermissions;
 
     public function __construct()
     {
         $this->title = 'Product';
         $this->generalUri = 'product';
+        // $this->arrPermissions = [];
         $this->actionButtons = ['btn_edit', 'btn_show', 'btn_delete'];
 
         $this->tableHeaders = [
